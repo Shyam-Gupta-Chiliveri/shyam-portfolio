@@ -346,12 +346,12 @@ export const projects: Project[] = [
   {
     slug: "materials-intelligence-platform",
     title: "Materials Intelligence Platform",
-    subtitle: "The three materials desks on GitHub Pages",
+    subtitle: "Grafana plant board on Kubernetes, Oracle Always Free",
     category: "Engineering",
     summary:
-      "The case desk, the microscope and the standards desk are public on GitHub Pages. This repo keeps the Kubernetes and Prometheus files that used to watch those three addresses.",
-    metrics: ["3 public desks", "GitHub Pages", "Case, microscope, standards"],
-    stack: ["GitHub Pages", "Prometheus", "Kubernetes", "k3s", "Terraform"],
+      "Operations board for the three public materials apps. Prometheus probes each HTTPS address every 15 seconds. Grafana shows in-service or offline, answer time, certificate days left, disk, uptime, CPU and RAM on a 24 GB Frankfurt Ampere VM. Cost: €0.",
+    metrics: ["k3s + Prometheus", "Oracle Always Free", "Frankfurt", "Live Grafana"],
+    stack: ["Grafana", "Prometheus", "Kubernetes", "k3s", "Terraform", "Oracle Cloud"],
     github: "https://github.com/Shyam-Gupta-Chiliveri/Materials-Intelligence-Platform",
     demo: "https://shyam-gupta-chiliveri.github.io/materials-intelligence/",
   },
