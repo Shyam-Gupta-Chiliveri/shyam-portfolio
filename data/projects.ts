@@ -95,8 +95,8 @@ export const projects: Project[] = [
     github: "https://github.com/Shyam-Gupta-Chiliveri/Agentic-AI__Materials-Intelligence-MI-",
     demo: "https://shyam-gupta-chiliveri.github.io/materials-intelligence/",
     extraLinks: [
-      { label: "Case desk", href: "https://huggingface.co/spaces/Shyam-sunder-Chiliveri/materials-intelligence" },
-      { label: "SEM classifier", href: "https://huggingface.co/spaces/Shyam-sunder-Chiliveri/sem-classifier" },
+      { label: "Case desk", href: "https://shyam-sunder-chiliveri-materials-intelligence.hf.space" },
+      { label: "SEM classifier", href: "https://shyam-sunder-chiliveri-sem-classifier.hf.space" },
       { label: "RAG desk", href: "https://shyam-gupta-chiliveri.github.io/materials-intelligence/rag/" },
     ],
     caseStudy: {
@@ -327,7 +327,7 @@ export const projects: Project[] = [
     metrics: ["Multimodal AI", "Knowledge Graphs", "Ontology-driven"],
     stack: ["Python", "Knowledge Graphs", "Ontologies", "LLM", "PyTorch"],
     github: "https://github.com/Shyam-Gupta-Chiliveri/AI-based-material-analysis-system-with-multimodal-learning",
-    demo: "https://huggingface.co/spaces/Shyam-sunder-Chiliveri/sem-classifier",
+    demo: "https://shyam-sunder-chiliveri-sem-classifier.hf.space",
     extraLinks: [{ label: "RAG desk", href: "https://shyam-gupta-chiliveri.github.io/materials-intelligence/rag/" }],
   },
   {
