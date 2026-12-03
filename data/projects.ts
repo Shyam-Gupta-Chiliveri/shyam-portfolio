@@ -95,9 +95,9 @@ export const projects: Project[] = [
     github: "https://github.com/Shyam-Gupta-Chiliveri/Agentic-AI__Materials-Intelligence-MI-",
     demo: "https://shyam-gupta-chiliveri.github.io/materials-intelligence/",
     extraLinks: [
-      { label: "Case desk", href: "https://138.2.179.154.sslip.io" },
-      { label: "SEM classifier", href: "https://sem.138.2.179.154.sslip.io" },
-      { label: "RAG desk", href: "https://rag.138.2.179.154.sslip.io" },
+      { label: "Case desk", href: "https://shyam-gupta-chiliveri.github.io/materials-intelligence/case/" },
+      { label: "SEM classifier", href: "https://shyam-gupta-chiliveri.github.io/materials-intelligence/sem/" },
+      { label: "RAG desk", href: "https://shyam-gupta-chiliveri.github.io/materials-intelligence/rag/" },
     ],
     caseStudy: {
       problem:
@@ -196,8 +196,8 @@ export const projects: Project[] = [
     metrics: ["400 districts", "MAE 1.50 on unseen states", "ρ = 0.74 density vs class"],
     stack: ["Python", "scikit-learn", "FastAPI", "BM25", "SQLite", "Docker", "n8n"],
     github: "https://github.com/Shyam-Gupta-Chiliveri/ClaimGuard-Agent",
-    demo: "https://claimguard.138.2.179.154.sslip.io",
-    extraLinks: [{ label: "Workflows", href: "https://n8n.138.2.179.154.sslip.io" }],
+    demo: "https://shyam-gupta-chiliveri.github.io/ClaimGuard-Agent/",
+    extraLinks: [{ label: "Workflows", href: "https://github.com/Shyam-Gupta-Chiliveri/ClaimGuard-Agent/tree/main/claimguard/n8n" }],
   },
   {
     slug: "quellberg-receipt-review",
@@ -210,7 +210,7 @@ export const projects: Project[] = [
     metrics: ["16/16 decisions", "32/32 findings", "112/112 fields"],
     stack: ["Python", "pdfplumber", "Tesseract", "Docker", "JavaScript"],
     github: "https://github.com/Shyam-Gupta-Chiliveri/invoice-review-agent",
-    demo: "https://invoice.138.2.179.154.sslip.io/",
+    demo: "https://shyam-gupta-chiliveri.github.io/invoice-review-agent/",
   },
   {
     slug: "commerce-ops-agent",
@@ -223,7 +223,7 @@ export const projects: Project[] = [
     metrics: ["6/6 grounded tickets", "53/53 checks", "0 policy violations"],
     stack: ["Python", "FastAPI", "SQLite", "Docker", "pytest"],
     github: "https://github.com/Shyam-Gupta-Chiliveri/commerce-ops-agent",
-    demo: "https://ops.138.2.179.154.sslip.io/",
+    demo: "https://shyam-gupta-chiliveri.github.io/commerce-ops-agent/",
   },
   {
     slug: "snowflake-cortex-materials-copilot",
@@ -236,7 +236,7 @@ export const projects: Project[] = [
     metrics: ["385k test mirror", "1,999 SEM images", "WI-HT-4CR13 gate"],
     stack: ["Snowflake", "Cortex", "Node.js", "Express", "React", "Docker"],
     github: "https://github.com/Shyam-Gupta-Chiliveri/Snowflake-Cortex-Materials-Copilot",
-    demo: "https://cortex.138.2.179.154.sslip.io",
+    demo: "https://shyam-gupta-chiliveri.github.io/Snowflake-Cortex-Materials-Copilot/",
   },
   {
     slug: "sap-btp-quality-copilot",
@@ -249,7 +249,7 @@ export const projects: Project[] = [
     metrics: ["6 specialist tools", "Cpk at least 1.33", "136 demo lots"],
     stack: ["SAP CAP", "Node.js", "OData", "BM25", "SQLite"],
     github: "https://github.com/Shyam-Gupta-Chiliveri/SAP-BTP-Quality-Copilot",
-    demo: "https://quality.138.2.179.154.sslip.io",
+    demo: "https://shyam-gupta-chiliveri.github.io/SAP-BTP-Quality-Copilot/",
   },
   {
     slug: "hpc-deep-learning",
@@ -302,7 +302,7 @@ export const projects: Project[] = [
     metrics: ["Test R² 0.9002", "Test MAE 1.59", "Ridge ductility model"],
     stack: ["Python", "scikit-learn", "XGBoost", "LightGBM", "MLflow", "Docker"],
     github: "https://github.com/Shyam-Gupta-Chiliveri/axle-fracture-ml",
-    demo: "https://axle.138.2.179.154.sslip.io",
+    demo: "https://shyam-gupta-chiliveri.github.io/axle-fracture-ml/",
   },
   {
     slug: "moosic-atlas",
@@ -327,8 +327,8 @@ export const projects: Project[] = [
     metrics: ["Multimodal AI", "Knowledge Graphs", "Ontology-driven"],
     stack: ["Python", "Knowledge Graphs", "Ontologies", "LLM", "PyTorch"],
     github: "https://github.com/Shyam-Gupta-Chiliveri/AI-based-material-analysis-system-with-multimodal-learning",
-    demo: "https://sem.138.2.179.154.sslip.io",
-    extraLinks: [{ label: "RAG desk", href: "https://rag.138.2.179.154.sslip.io" }],
+    demo: "https://shyam-gupta-chiliveri.github.io/materials-intelligence/sem/",
+    extraLinks: [{ label: "RAG desk", href: "https://shyam-gupta-chiliveri.github.io/materials-intelligence/rag/" }],
   },
   {
     slug: "klarblick",
@@ -346,14 +346,14 @@ export const projects: Project[] = [
   {
     slug: "materials-intelligence-platform",
     title: "Materials Intelligence Platform",
-    subtitle: "Grafana plant board on Kubernetes, Oracle Always Free",
+    subtitle: "The three materials desks on GitHub Pages",
     category: "Engineering",
     summary:
-      "Operations board for the three public materials apps. Prometheus probes each HTTPS address every 15 seconds. Grafana shows in-service or offline, answer time, certificate days left, disk, uptime, CPU and RAM on a 24 GB Frankfurt Ampere VM. Cost: €0.",
-    metrics: ["k3s + Prometheus", "Oracle Always Free", "Frankfurt", "Live Grafana"],
-    stack: ["Grafana", "Prometheus", "Kubernetes", "k3s", "Terraform", "Oracle Cloud"],
+      "The case desk, the microscope and the standards desk are public on GitHub Pages. This repo keeps the Kubernetes and Prometheus files that used to watch those three addresses.",
+    metrics: ["3 public desks", "GitHub Pages", "Case, microscope, standards"],
+    stack: ["GitHub Pages", "Prometheus", "Kubernetes", "k3s", "Terraform"],
     github: "https://github.com/Shyam-Gupta-Chiliveri/Materials-Intelligence-Platform",
-    demo: "https://grafana.138.2.179.154.sslip.io/d/mi-platform/materials-intelligence-platform",
+    demo: "https://shyam-gupta-chiliveri.github.io/materials-intelligence/",
   },
   {
     slug: "lianes-library",
