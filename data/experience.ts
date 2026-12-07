@@ -17,6 +17,39 @@ export type Company = {
 /** Translated faithfully from the resume (Lebenslauf_Chiliveri_AI.pdf). */
 export const experience: Company[] = [
   {
+    name: "WBS Coding School & Ironhack",
+    location: "Halver",
+    period: "Oct 2025 – present",
+    roles: [
+      {
+        title: "Project Work — AI Prototype & Demo Developer",
+        subtitle: "Projektarbeit – KI-Prototyp- & Demo-Entwickler, Emerging Technologies",
+        period: "Oct 2025 – present",
+        bullets: [
+          "Built 6 live demos (Agentic AI, RAG, computer vision, ML) for manufacturing, automotive and finance; evaluated new LLMs and agent frameworks.",
+        ],
+        tags: ["Agentic AI", "RAG", "Computer Vision", "ML", "LLMs"],
+      },
+    ],
+  },
+  {
+    name: "Future Career Festival 2026",
+    location: "Düsseldorf",
+    period: "Oct 2026",
+    roles: [
+      {
+        title: "AI Tech Lead — AI & Innovation Hackathon",
+        subtitle: "WHU Otto Beisheim School of Management · KI Tech Lead – KI & Innovations-Hackathon",
+        period: "Oct 2026",
+        bullets: [
+          "Top 25% of 76 applicants; led a five-person, cross-functional AI team from start to finish.",
+          "Built a production-ready AI solution and presented it to a jury from CompuGroup Medical, L'Oréal and Infosys.",
+        ],
+        tags: ["Hackathon", "Cross-functional team", "AI solution"],
+      },
+    ],
+  },
+  {
     name: "Stemmermann Induktivhärterei GmbH",
     location: "Radevormwald",
     period: "Feb – Mar 2026",
