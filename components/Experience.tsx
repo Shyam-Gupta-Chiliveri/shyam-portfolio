@@ -8,7 +8,7 @@ export default function Experience() {
       id="experience"
       eyebrow="Experience"
       title="The story so far."
-      sub="Four companies, one thread: from production ML to semantic digital twins."
+      sub="Engineering roles plus current project work and a hackathon, one thread: from production ML to semantic digital twins."
     >
       <ol className="timeline space-y-14">
         {experience.map((company, i) => (
